@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport 
+    xmlns="http://jasperreports.sourceforge.net/jasperreports"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd"
+    name="SampleReport"
+    pageWidth="595"
+    pageHeight="842"
+    columnWidth="515"
+    leftMargin="40"
+    rightMargin="40"
+    topMargin="50"
+    bottomMargin="50"
+    uuid="4b20bc0d-8ac4-4148-9fbd-7de745028f99"
+    language="java">
+
+    <queryString>
+        <![CDATA[]]>
+    </queryString>
+
+    <!-- PARAMS -->
+    <parameter name="A" class="java.lang.Double"/>
+    <parameter name="B" class="java.lang.Double"/>
+
+    <title>
+        <band height="350">
+
+            <staticText>
+                <reportElement x="0" y="10" width="515" height="30"/>
+                <textElement textAlignment="Center">
+                    <font size="22" isBold="true"/>
+                </textElement>
+                <text><![CDATA[Reporte de Suma]]></text>
+            </staticText>
+
+            <!-- A -->
+            <staticText>
+                <reportElement x="0" y="80" width="250" height="30"/>
+                <textElement textAlignment="Right">
+                    <font size="18"/>
+                </textElement>
+                <text><![CDATA[A =]]></text>
+            </staticText>
+
+            <textField>
+                <reportElement x="260" y="80" width="200" height="30"/>
+                <textFieldExpression><![CDATA[$P{A}]]></textFieldExpression>
+            </textField>
+
+            <!-- B -->
+            <staticText>
+                <reportElement x="0" y="120" width="250" height="30"/>
+                <textElement textAlignment="Right">
+                    <font size="18"/>
+                </textElement>
+                <text><![CDATA[B =]]></text>
+            </staticText>
+
+            <textField>
+                <reportElement x="260" y="120" width="200" height="30"/>
+                <textFieldExpression><![CDATA[$P{B}]]></textFieldExpression>
+            </textField>
+
+            <!-- SUMA -->
+            <staticText>
+                <reportElement x="0" y="160" width="250" height="30"/>
+                <textElement textAlignment="Right">
+                    <font size="18"/>
+                </textElement>
+                <text><![CDATA[A + B =]]></text>
+            </staticText>
+
+            <textField>
+                <reportElement x="260" y="160" width="200" height="30"/>
+                <textElement>
+                    <font size="18" isBold="true"/>
+                </textElement>
+                <textFieldExpression><![CDATA[$P{A} + $P{B}]]></textFieldExpression>
+            </textField>
+
+        </band>
+    </title>
+
+</jasperReport>
